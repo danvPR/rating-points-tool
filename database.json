@@ -14485,7 +14485,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-01"
+            "2026-12-04"
         ],
         "last_comment_date": "2026-11-04",
         "total_deducted": 0,
@@ -14545,7 +14545,8 @@
             "addprojecttostudio-360765578",
             "addprojecttostudio-360926855",
             "addprojecttostudio-360994653",
-            "addprojecttostudio-361107040"
+            "addprojecttostudio-361107040",
+            "addprojecttostudio-361575942"
         ],
         "projects_today": 3,
         "last_project_date": "2026-11-29"
@@ -54751,7 +54752,7 @@
         "active_dates": [
             "2026-12-02"
         ],
-        "last_comment_date": "2026-11-02",
+        "last_comment_date": "2026-11-05",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -56859,7 +56860,7 @@
         "active_dates": [
             "2026-12-03"
         ],
-        "last_comment_date": "2026-11-02",
+        "last_comment_date": "2026-11-03",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -92106,6 +92107,13 @@
             "content": "GGCTVSPC",
             "datetime_created": "2026-12-03T23:44:55.000Z",
             "replies": {}
+        },
+        "338660112": {
+            "id": "338660112",
+            "author": "quanbao15_scratch",
+            "content": "Cho m&igrave;nh v&agrave;o với",
+            "datetime_created": "2026-12-04T08:46:06.000Z",
+            "replies": {}
         }
     },
     "Thai_hung": {
@@ -107718,6 +107726,22 @@
         "new_logs": [],
         "processed_comments": [
             "338601709"
+        ],
+        "processed_projects": [],
+        "processed_activities": [],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "quanbao15_scratch": {
+        "active_dates": [
+            "2026-12-04"
+        ],
+        "last_comment_date": "2026-12-04",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [
+            "338660112"
         ],
         "processed_projects": [],
         "processed_activities": [],
