@@ -11091,7 +11091,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-07"
+            "2026-12-08"
         ],
         "last_comment_date": "2026-11-11",
         "total_deducted": 0,
@@ -11274,18 +11274,6 @@
             "1445879822"
         ],
         "processed_activities": [
-            "addprojecttostudio-361446505",
-            "removeprojectstudio-86409186",
-            "addprojecttostudio-361446458",
-            "removeprojectstudio-86409175",
-            "addprojecttostudio-361446264",
-            "removeprojectstudio-86409148",
-            "addprojecttostudio-361559853",
-            "removeprojectstudio-86426450",
-            "addprojecttostudio-361559829",
-            "removeprojectstudio-86426441",
-            "addprojecttostudio-361559815",
-            "removeprojectstudio-86426433",
             "addprojecttostudio-361555048",
             "removeprojectstudio-86425833",
             "addprojecttostudio-361555000",
@@ -11373,7 +11361,19 @@
             "addprojecttostudio-362132372",
             "removeprojectstudio-86522512",
             "addprojecttostudio-362132249",
-            "removeprojectstudio-86522453"
+            "removeprojectstudio-86522453",
+            "addprojecttostudio-362277550",
+            "removeprojectstudio-86546793",
+            "addprojecttostudio-362277512",
+            "removeprojectstudio-86546780",
+            "addprojecttostudio-362277132",
+            "removeprojectstudio-86546635",
+            "addprojecttostudio-362267301",
+            "removeprojectstudio-86544927",
+            "addprojecttostudio-362267284",
+            "removeprojectstudio-86544918",
+            "addprojecttostudio-362267207",
+            "removeprojectstudio-86544880"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-04"
@@ -48550,7 +48550,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-11-11"
+            "2026-12-08"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -48559,14 +48559,16 @@
         "processed_comments": [],
         "processed_projects": [
             "1370110365",
-            "1438375699"
+            "1438375699",
+            "1449030418"
         ],
         "processed_activities": [
             "addprojecttostudio-344527210",
-            "addprojecttostudio-357820856"
+            "addprojecttostudio-357820856",
+            "addprojecttostudio-362279433"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-11-11"
+        "last_project_date": "2026-12-08"
     },
     "ANNIE-__": {
         "score": 100,
