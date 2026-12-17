@@ -52596,7 +52596,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-09-16"
+            "2026-12-17"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -52617,7 +52617,8 @@
             "addprojecttostudio-341467974",
             "addprojecttostudio-341598573",
             "addprojecttostudio-341598519",
-            "addprojecttostudio-348555343"
+            "addprojecttostudio-348555343",
+            "addprojecttostudio-363816201"
         ],
         "projects_today": 1,
         "last_project_date": "2026-09-16"
@@ -66772,7 +66773,7 @@
     },
     "chris_on_scratch2": {
         "active_dates": [
-            "2026-12-15"
+            "2026-12-17"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -66802,7 +66803,8 @@
             "addprojecttostudio-359987566",
             "addprojecttostudio-360092068",
             "addprojecttostudio-362352400",
-            "addprojecttostudio-363458110"
+            "addprojecttostudio-363458110",
+            "addprojecttostudio-363821700"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-08"
@@ -94723,6 +94725,12 @@
                     "author": "FleirosAnimator",
                     "content": "C&ograve;n t&ocirc;i l&agrave;m dự &aacute;n th&igrave; chẳng ai quan t&acirc;m",
                     "datetime_created": "2026-12-16T15:08:59.000Z"
+                },
+                "339657657": {
+                    "id": "339657657",
+                    "author": "Thai_hung",
+                    "content": "ch&uacute;ng l&agrave; &quot;người c&ugrave;ng khổ&quot;(Le Paria)",
+                    "datetime_created": "2026-12-16T23:41:31.000Z"
                 }
             }
         },
@@ -94774,7 +94782,8 @@
             "338364171",
             "338362895",
             "338997717",
-            "339627199"
+            "339627199",
+            "339657657"
         ],
         "processed_projects": [
             "1380214911",
@@ -101956,19 +101965,21 @@
     },
     "KazerChess": {
         "active_dates": [
-            "2026-09-08"
+            "2026-12-17"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [],
-        "processed_projects": [],
+        "processed_projects": [
+            "1363276543"
+        ],
         "processed_activities": [
             "becomecurator-158946469"
         ],
-        "projects_today": 0,
-        "last_project_date": ""
+        "projects_today": 1,
+        "last_project_date": "2026-12-17"
     },
     "linhnhi14": {
         "active_dates": [
@@ -109084,7 +109095,7 @@
     },
     "KazerVN": {
         "active_dates": [
-            "2026-11-17"
+            "2026-12-17"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -109093,7 +109104,8 @@
         "processed_comments": [],
         "processed_projects": [],
         "processed_activities": [
-            "addprojecttostudio-358884524"
+            "addprojecttostudio-358884524",
+            "addprojecttostudio-363824507"
         ],
         "projects_today": 0,
         "last_project_date": ""
@@ -113695,5 +113707,53 @@
         "processed_activities": [],
         "projects_today": 1,
         "last_project_date": "2026-12-16"
+    },
+    "sam_119": {
+        "active_dates": [
+            "2026-12-17"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161277583"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "1LarperPup": {
+        "active_dates": [
+            "2026-12-17"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1452185626"
+        ],
+        "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-17"
+    },
+    "-Exotic_boi-": {
+        "active_dates": [
+            "2026-12-17"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1094085083"
+        ],
+        "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-17"
     }
 }
