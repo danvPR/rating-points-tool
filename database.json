@@ -34190,7 +34190,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-16"
+            "2026-12-17"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -34202,7 +34202,8 @@
         ],
         "processed_activities": [
             "addprojecttostudio-363604966",
-            "addprojecttostudio-363735836"
+            "addprojecttostudio-363735836",
+            "addprojecttostudio-363935831"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-16"
@@ -39043,7 +39044,9 @@
             "removeprojectstudio-86789953",
             "addprojecttostudio-363833650",
             "addprojecttostudio-363887938",
-            "addprojecttostudio-363887797"
+            "addprojecttostudio-363887797",
+            "addprojecttostudio-363923734",
+            "addprojecttostudio-363923649"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-11"
@@ -48170,13 +48173,15 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-11-13"
+            "2026-12-17"
         ],
-        "last_comment_date": "",
+        "last_comment_date": "2026-12-17",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
-        "processed_comments": [],
+        "processed_comments": [
+            "339715182"
+        ],
         "processed_projects": [
             "1392646248",
             "1315437807"
@@ -57310,7 +57315,7 @@
         "active_dates": [
             "2026-12-17"
         ],
-        "last_comment_date": "2026-11-18",
+        "last_comment_date": "2026-11-19",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -94903,6 +94908,13 @@
                     "datetime_created": "2026-12-17T12:48:12.000Z"
                 }
             }
+        },
+        "339715182": {
+            "id": "339715182",
+            "author": "Nam_Creative2017",
+            "content": "guys i&apos;m back :D",
+            "datetime_created": "2026-12-17T17:27:38.000Z",
+            "replies": {}
         }
     },
     "Thai_hung": {
@@ -114186,5 +114198,21 @@
         "processed_activities": [],
         "projects_today": 1,
         "last_project_date": "2026-12-17"
+    },
+    "DevLMC": {
+        "active_dates": [
+            "2026-12-17"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161293111"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
     }
 }
