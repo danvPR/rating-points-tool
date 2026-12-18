@@ -8048,17 +8048,11 @@
         "active_dates": [
             "2026-12-18"
         ],
-        "last_comment_date": "2026-11-19",
+        "last_comment_date": "2026-11-20",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [
-            "330696708",
-            "330670005",
-            "330696728",
-            "330670025",
-            "330670061",
-            "330696690",
             "330658040",
             "330658280",
             "330658457",
@@ -8302,7 +8296,13 @@
             "339696271",
             "339696372",
             "339756816",
-            "339756795"
+            "339756795",
+            "339776919",
+            "339776651",
+            "339776666",
+            "339776687",
+            "339776702",
+            "339776745"
         ],
         "processed_projects": [
             "1322617821",
@@ -8337,17 +8337,6 @@
             "1452385601"
         ],
         "processed_activities": [
-            "addprojecttostudio-353613928",
-            "addprojecttostudio-353613927",
-            "removeprojectstudio-85151581",
-            "addprojecttostudio-353613922",
-            "addprojecttostudio-354484444",
-            "removeprojectstudio-85286617",
-            "removeprojectstudio-85365494",
-            "addprojecttostudio-354985040",
-            "removeprojectstudio-85365489",
-            "removeprojectstudio-85365486",
-            "addprojecttostudio-354985030",
             "addprojecttostudio-354985029",
             "removeprojectstudio-85365481",
             "addprojecttostudio-354985018",
@@ -8436,7 +8425,18 @@
             "removeprojectstudio-86798341",
             "removeprojectstudio-86798340",
             "removeprojectstudio-86798339",
-            "addprojecttostudio-364016089"
+            "addprojecttostudio-364016089",
+            "removeprojectstudio-86826023",
+            "removeprojectstudio-86826019",
+            "removeprojectstudio-86825935",
+            "removeprojectstudio-86825932",
+            "removeprojectstudio-86825922",
+            "removeprojectstudio-86825921",
+            "removeprojectstudio-86825919",
+            "removeprojectstudio-86825917",
+            "removeprojectstudio-86825916",
+            "removeprojectstudio-86825915",
+            "removeprojectstudio-86825913"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-18"
@@ -11139,7 +11139,7 @@
         "active_dates": [
             "2026-12-18"
         ],
-        "last_comment_date": "2026-11-19",
+        "last_comment_date": "2026-11-20",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -11277,7 +11277,10 @@
             "339360683",
             "339377392",
             "339377407",
-            "339388869"
+            "339388869",
+            "339765211",
+            "339781987",
+            "339782004"
         ],
         "processed_projects": [
             "1329652114",
@@ -11329,12 +11332,6 @@
             "1450639076"
         ],
         "processed_activities": [
-            "addprojecttostudio-362679677",
-            "addprojecttostudio-362679575",
-            "removeprojectstudio-86608810",
-            "addprojecttostudio-362679535",
-            "removeprojectstudio-86608787",
-            "addprojecttostudio-362679486",
             "removeprojectstudio-86608766",
             "addprojecttostudio-362788740",
             "removeprojectstudio-86625307",
@@ -11428,7 +11425,13 @@
             "addprojecttostudio-364003951",
             "removeprojectstudio-86816255",
             "addprojecttostudio-364003921",
-            "removeprojectstudio-86816242"
+            "removeprojectstudio-86816242",
+            "addprojecttostudio-364069024",
+            "removeprojectstudio-86827587",
+            "addprojecttostudio-364068980",
+            "removeprojectstudio-86827577",
+            "addprojecttostudio-364068919",
+            "removeprojectstudio-86827562"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-16"
@@ -13494,7 +13497,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-11"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -13506,7 +13509,8 @@
             "1365895206",
             "1366061856",
             "1369610473",
-            "1448750916"
+            "1448750916",
+            "1449077055"
         ],
         "processed_activities": [
             "addprojecttostudio-341476476",
@@ -13515,10 +13519,11 @@
             "addprojecttostudio-342040524",
             "addprojecttostudio-344283500",
             "addprojecttostudio-362295900",
-            "addprojecttostudio-362858654"
+            "addprojecttostudio-362858654",
+            "addprojecttostudio-364069085"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-08"
+        "last_project_date": "2026-12-18"
     },
     "minhluan_hht": {
         "score": 100,
@@ -13928,7 +13933,7 @@
         "active_dates": [
             "2026-12-15"
         ],
-        "last_comment_date": "2026-11-18",
+        "last_comment_date": "2026-11-19",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -18819,7 +18824,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-16"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -18858,7 +18863,8 @@
             "1447187829",
             "1448429503",
             "1450685513",
-            "1451330145"
+            "1451330145",
+            "1452429864"
         ],
         "processed_activities": [
             "addprojecttostudio-342129894",
@@ -18894,7 +18900,7 @@
             "addprojecttostudio-363612563"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-16"
+        "last_project_date": "2026-12-18"
     },
     "orionblockguyanimate": {
         "score": 100,
@@ -22981,7 +22987,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-17"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-11-20",
         "total_deducted": 0,
@@ -23022,7 +23028,8 @@
             "1444301439",
             "1446038156",
             "1448189882",
-            "1381000272"
+            "1381000272",
+            "1448133684"
         ],
         "processed_activities": [
             "addprojecttostudio-344570699",
@@ -23058,7 +23065,7 @@
             "addprojecttostudio-363890594"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-17"
+        "last_project_date": "2026-12-18"
     },
     "hieutambidi": {
         "score": 100,
@@ -23238,7 +23245,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-11-14"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -23247,7 +23254,8 @@
         "processed_comments": [],
         "processed_projects": [
             "1367409490",
-            "1440060612"
+            "1440060612",
+            "1445340800"
         ],
         "processed_activities": [
             "addprojecttostudio-342873804",
@@ -23257,7 +23265,7 @@
             "addprojecttostudio-358326314"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-11-14"
+        "last_project_date": "2026-12-18"
     },
     "ntm2014": {
         "score": 100,
@@ -28050,7 +28058,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-09-02"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -28059,14 +28067,16 @@
         "processed_comments": [],
         "processed_projects": [
             "1366164613",
-            "1377223478"
+            "1377223478",
+            "1452755263"
         ],
         "processed_activities": [
             "addprojecttostudio-343292633",
-            "addprojecttostudio-346444884"
+            "addprojecttostudio-346444884",
+            "addprojecttostudio-364063489"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-09-02"
+        "last_project_date": "2026-12-18"
     },
     "nguyetanh33443": {
         "score": 100,
@@ -49174,9 +49184,9 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-17"
+            "2026-12-18"
         ],
-        "last_comment_date": "2026-11-24",
+        "last_comment_date": "2026-11-20",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -49207,7 +49217,8 @@
             "337879718",
             "338678417",
             "338680504",
-            "339698751"
+            "339698751",
+            "339768940"
         ],
         "processed_projects": [
             "1383418993",
@@ -50217,7 +50228,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-07"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -50250,7 +50261,8 @@
             "1436358719",
             "1299364803",
             "1443757774",
-            "1448200590"
+            "1448200590",
+            "1452746426"
         ],
         "processed_activities": [
             "addprojecttostudio-341710474",
@@ -50289,10 +50301,11 @@
             "addprojecttostudio-361868788",
             "removeprojectstudio-86477530",
             "addprojecttostudio-361984038",
-            "addprojecttostudio-362123304"
+            "addprojecttostudio-362123304",
+            "addprojecttostudio-364060638"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-05"
+        "last_project_date": "2026-12-18"
     },
     "leanhquangnguuu": {
         "score": 100,
@@ -55720,7 +55733,7 @@
         "active_dates": [
             "2026-12-11"
         ],
-        "last_comment_date": "2026-11-20",
+        "last_comment_date": "2026-12-11",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -55969,9 +55982,9 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-11-01"
+            "2026-12-18"
         ],
-        "last_comment_date": "2026-11-01",
+        "last_comment_date": "2026-12-18",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -56014,7 +56027,8 @@
             "333066654",
             "333162139",
             "335827163",
-            "336130467"
+            "336130467",
+            "339782824"
         ],
         "processed_projects": [
             "1328371269",
@@ -56038,7 +56052,10 @@
             "addprojecttostudio-346439277",
             "removeprojectstudio-84010105",
             "addprojecttostudio-346570946",
-            "addprojecttostudio-346570942"
+            "addprojecttostudio-346570942",
+            "addprojecttostudio-364071056",
+            "addprojecttostudio-364071047",
+            "addprojecttostudio-364071045"
         ],
         "projects_today": 1,
         "last_project_date": "2026-09-02"
@@ -57303,7 +57320,7 @@
     },
     "bicoidev": {
         "active_dates": [
-            "2026-12-17"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-11-19",
         "total_deducted": 0,
@@ -57564,8 +57581,6 @@
             "1395511512"
         ],
         "processed_activities": [
-            "addprojecttostudio-343293445",
-            "addprojecttostudio-343513846",
             "addprojecttostudio-343577498",
             "addprojecttostudio-343711292",
             "removeprojectstudio-83575341",
@@ -57663,7 +57678,9 @@
             "removeprojectstudio-86409215",
             "addprojecttostudio-361761912",
             "addprojecttostudio-362747223",
-            "addprojecttostudio-362747218"
+            "addprojecttostudio-362747218",
+            "addprojecttostudio-364058805",
+            "removeprojectstudio-86825993"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-05"
@@ -61154,7 +61171,7 @@
     },
     "minh13036": {
         "active_dates": [
-            "2026-12-15"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -61194,7 +61211,8 @@
             "1450818177",
             "1451066527",
             "1451065560",
-            "1451468492"
+            "1451468492",
+            "1452724081"
         ],
         "processed_activities": [
             "becomecurator-158334944",
@@ -61231,7 +61249,7 @@
             "addprojecttostudio-363487784"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-15"
+        "last_project_date": "2026-12-18"
     },
     "hiimnpc": {
         "active_dates": [
@@ -64210,7 +64228,7 @@
         "active_dates": [
             "2026-11-28"
         ],
-        "last_comment_date": "2026-11-19",
+        "last_comment_date": "2026-11-28",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -69431,7 +69449,7 @@
             "2026-11-23",
             "2026-11-29"
         ],
-        "last_comment_date": "2026-11-19",
+        "last_comment_date": "2026-11-23",
         "total_deducted": 5,
         "new_comments": [],
         "new_logs": [],
@@ -94865,6 +94883,18 @@
                     "author": "FleirosAnimator",
                     "content": "CCVC bị overrated m&agrave;",
                     "datetime_created": "2026-12-18T07:02:01.000Z"
+                },
+                "339768940": {
+                    "id": "339768940",
+                    "author": "Ivandtvn",
+                    "content": "ko hiểu tại sao 1 c&aacute;i trend từ thời n&agrave;o r vẫn bị &dstrok;&agrave;o ra, chắc tại scratch dễ l&agrave;m ccvc",
+                    "datetime_created": "2026-12-18T11:43:59.000Z"
+                },
+                "339776745": {
+                    "id": "339776745",
+                    "author": "cunken",
+                    "content": "ccvc scratch belike: 90% newbie v&agrave; beginner animation ;-;",
+                    "datetime_created": "2026-12-18T13:40:24.000Z"
                 }
             }
         },
@@ -94933,6 +94963,115 @@
                     "datetime_created": "2026-12-18T07:01:30.000Z"
                 }
             }
+        },
+        "339779585": {
+            "id": "339779585",
+            "author": "ADHDoyokun",
+            "content": "lalalalala",
+            "datetime_created": "2026-12-18T14:19:20.000Z",
+            "replies": {}
+        },
+        "339776919": {
+            "id": "339776919",
+            "author": "cunken",
+            "content": "l&acirc;u l&acirc;u c&aacute;c manager xo&aacute; bớt mấy dự &aacute;n remix lỏ nha ;-; tr&aacute;nh tr&ocirc;i b&agrave;i",
+            "datetime_created": "2026-12-18T13:42:23.000Z",
+            "replies": {
+                "339782824": {
+                    "id": "339782824",
+                    "author": "TOM27102011",
+                    "content": "tưởng ko d&ugrave;ng scr nx m&agrave; cunken=)))))))",
+                    "datetime_created": "2026-12-18T15:13:34.000Z"
+                }
+            }
+        },
+        "339773684": {
+            "id": "339773684",
+            "author": "Happy0355",
+            "content": "cho m&igrave;nh v&agrave;o vs",
+            "datetime_created": "2026-12-18T13:00:47.000Z",
+            "replies": {
+                "339776651": {
+                    "id": "339776651",
+                    "author": "cunken",
+                    "content": "tất nhi&ecirc;n r ^^ Bạn h&atilde;y tu&acirc;n thủ theo quy &dstrok;ịnh của Studio! https://scratch.mit.edu/projects/1380976637",
+                    "datetime_created": "2026-12-18T13:39:12.000Z"
+                }
+            }
+        },
+        "339771765": {
+            "id": "339771765",
+            "author": "taostudiocuatoi",
+            "content": "cho m&igrave;nh v&agrave;o với",
+            "datetime_created": "2026-12-18T12:31:58.000Z",
+            "replies": {
+                "339776666": {
+                    "id": "339776666",
+                    "author": "cunken",
+                    "content": "sao m&agrave; ko &dstrok;c &dstrok;c chứ ^^ Bạn h&atilde;y tu&acirc;n thủ theo quy &dstrok;ịnh của Studio! https://scratch.mit.edu/projects/1380976637",
+                    "datetime_created": "2026-12-18T13:39:25.000Z"
+                }
+            }
+        },
+        "339770318": {
+            "id": "339770318",
+            "author": "Vuicungmoinguoi1905",
+            "content": "bạn l&agrave; ban quản l&yacute; của nh&oacute;m &agrave;\ncảm ơn bạn v&igrave; &dstrok;&atilde; cho m&igrave;nh v&ocirc; nha.",
+            "datetime_created": "2026-12-18T12:08:35.000Z",
+            "replies": {}
+        },
+        "339765211": {
+            "id": "339765211",
+            "author": "ReallySopa",
+            "content": "Ai vẽ &quot;&dstrok;ẹp&quot; vậy? Xin giơ tay l&ecirc;n ✋ &dstrok;ể t&ocirc;i xem bức tranh của bạn... v&igrave; sao kh&ocirc;ng? <img src=\"/images/emoji/wink-cat.png\" class=\"emoji\" alt=\"wink-cat emoji\">",
+            "datetime_created": "2026-12-18T10:25:54.000Z",
+            "replies": {
+                "339776687": {
+                    "id": "339776687",
+                    "author": "cunken",
+                    "content": "+)))",
+                    "datetime_created": "2026-12-18T13:39:45.000Z"
+                },
+                "339779516": {
+                    "id": "339779516",
+                    "author": "ADHDoyokun",
+                    "content": "hello",
+                    "datetime_created": "2026-12-18T14:18:04.000Z"
+                },
+                "339781987": {
+                    "id": "339781987",
+                    "author": "ReallySopa",
+                    "content": "Hi here. <img src=\"/images/emoji/cat.png\" class=\"emoji\" alt=\"cat emoji\">",
+                    "datetime_created": "2026-12-18T15:00:18.000Z"
+                },
+                "339782004": {
+                    "id": "339782004",
+                    "author": "ReallySopa",
+                    "content": "Hehe! <img src=\"/images/emoji/rainbow-cat.png\" class=\"emoji\" alt=\"rainbow-cat emoji\">",
+                    "datetime_created": "2026-12-18T15:00:33.000Z"
+                }
+            }
+        },
+        "339764143": {
+            "id": "339764143",
+            "author": "phuocvule",
+            "content": "cho m&igrave;nh z&ocirc;&ocirc;&ocirc; &dstrok;ược ko? ^v^",
+            "datetime_created": "2026-12-18T10:01:26.000Z",
+            "replies": {
+                "339776702": {
+                    "id": "339776702",
+                    "author": "cunken",
+                    "content": "sao m&agrave; ko &dstrok;c &dstrok;c chứ bro ^^ Bạn h&atilde;y tu&acirc;n thủ theo quy &dstrok;ịnh của Studio! https://scratch.mit.edu/projects/1380976637",
+                    "datetime_created": "2026-12-18T13:39:55.000Z"
+                }
+            }
+        },
+        "339762805": {
+            "id": "339762805",
+            "author": "meocatcute",
+            "content": "H&ocirc;m nay mk thi &apos;0&apos;",
+            "datetime_created": "2026-12-18T09:30:31.000Z",
+            "replies": {}
         }
     },
     "Thai_hung": {
@@ -95124,7 +95263,7 @@
     },
     "Vuicungscratch_hehe": {
         "active_dates": [
-            "2026-11-12"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-10-15",
         "total_deducted": 0,
@@ -95230,7 +95369,8 @@
             "removeprojectstudio-85528792",
             "addprojecttostudio-356101911",
             "addprojecttostudio-357095370",
-            "addprojecttostudio-358040607"
+            "addprojecttostudio-358040607",
+            "addprojecttostudio-364062251"
         ],
         "projects_today": 1,
         "last_project_date": "2026-11-12"
@@ -102612,7 +102752,7 @@
     },
     "sigmaguyvn349-_": {
         "active_dates": [
-            "2026-11-23"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-11-04",
         "total_deducted": 0,
@@ -102628,7 +102768,8 @@
             "1376610922",
             "1380701670",
             "1397883375",
-            "1380602736"
+            "1380602736",
+            "1451574878"
         ],
         "processed_activities": [
             "addprojecttostudio-348141597",
@@ -102642,7 +102783,7 @@
             "addprojecttostudio-356948132"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-11-23"
+        "last_project_date": "2026-12-18"
     },
     "hadieudeday_2": {
         "active_dates": [
@@ -103100,7 +103241,7 @@
     },
     "gaoui2017": {
         "active_dates": [
-            "2026-12-11"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-09-17",
         "total_deducted": 0,
@@ -103137,7 +103278,8 @@
             "1442764809",
             "1445148900",
             "1448122379",
-            "1450376573"
+            "1450376573",
+            "1452727543"
         ],
         "processed_activities": [
             "addprojecttostudio-348866707",
@@ -103165,7 +103307,7 @@
             "addprojecttostudio-362839849"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-11"
+        "last_project_date": "2026-12-18"
     },
     "utopian_Link": {
         "active_dates": [
@@ -104701,7 +104843,7 @@
     },
     "K31_TheHien": {
         "active_dates": [
-            "2026-10-24"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-10-10",
         "total_deducted": 0,
@@ -104712,7 +104854,8 @@
             "334349050"
         ],
         "processed_projects": [
-            "1390396138"
+            "1390396138",
+            "1448174819"
         ],
         "processed_activities": [
             "becomecurator-159680764",
@@ -104720,7 +104863,7 @@
             "addprojecttostudio-354809366"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-10-24"
+        "last_project_date": "2026-12-18"
     },
     "Dungphantat_vn": {
         "active_dates": [
@@ -105814,38 +105957,10 @@
     },
     "Hello_VN123": {
         "active_dates": [
-            "2026-11-02",
-            "2026-11-04",
-            "2026-11-05",
-            "2026-11-06",
-            "2026-11-07",
-            "2026-11-08",
-            "2026-11-09",
-            "2026-11-11",
-            "2026-11-13",
-            "2026-11-14",
-            "2026-11-15",
-            "2026-11-17",
-            "2026-11-21",
-            "2026-11-24",
-            "2026-11-26",
-            "2026-11-27",
-            "2026-11-28",
-            "2026-11-29",
-            "2026-11-30",
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-05",
-            "2026-12-06",
-            "2026-12-08",
-            "2026-12-11",
-            "2026-12-13",
-            "2026-12-16",
-            "2026-12-17"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-10-16",
-        "total_deducted": 5,
+        "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [
@@ -105938,7 +106053,8 @@
             "1450719235",
             "1451234167",
             "1451983898",
-            "1452397076"
+            "1452397076",
+            "1452733967"
         ],
         "processed_activities": [
             "removeprojectstudio-85022712",
@@ -106043,7 +106159,7 @@
             "addprojecttostudio-363897527"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-17"
+        "last_project_date": "2026-12-18"
     },
     "spookykitty1": {
         "active_dates": [
@@ -108199,7 +108315,7 @@
     },
     "ADHDoyokun": {
         "active_dates": [
-            "2026-12-15"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-12-07",
         "total_deducted": 0,
@@ -108212,7 +108328,9 @@
             "336662974",
             "338904664",
             "339315403",
-            "339551718"
+            "339551718",
+            "339779585",
+            "339779516"
         ],
         "processed_projects": [
             "1398090634",
@@ -109471,7 +109589,7 @@
         "active_dates": [
             "2026-12-04"
         ],
-        "last_comment_date": "2026-11-20",
+        "last_comment_date": "2026-11-19",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -109519,7 +109637,7 @@
         "active_dates": [
             "2026-12-08"
         ],
-        "last_comment_date": "2026-11-21",
+        "last_comment_date": "2026-11-22",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -109752,7 +109870,7 @@
     },
     "Cuong-Duo": {
         "active_dates": [
-            "2026-12-11"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -109761,7 +109879,8 @@
         "processed_comments": [],
         "processed_projects": [
             "1442693702",
-            "1447864714"
+            "1447864714",
+            "1451872646"
         ],
         "processed_activities": [
             "addprojecttostudio-359569821",
@@ -109772,7 +109891,7 @@
             "addprojecttostudio-362820702"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-04"
+        "last_project_date": "2026-12-18"
     },
     "giaphuvn67": {
         "active_dates": [
@@ -109973,7 +110092,7 @@
     },
     "KENPLAZA": {
         "active_dates": [
-            "2026-11-24"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-11-24",
         "total_deducted": 0,
@@ -109983,10 +110102,15 @@
             "337896191",
             "337896236"
         ],
-        "processed_projects": [],
-        "processed_activities": [],
-        "projects_today": 0,
-        "last_project_date": ""
+        "processed_projects": [
+            "1334288181"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-364071135",
+            "becomecurator-161308591"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
     },
     "chihuy2015": {
         "active_dates": [
@@ -111243,7 +111367,8 @@
     "Phuochung9": {
         "active_dates": [
             "2026-12-12",
-            "2026-12-13"
+            "2026-12-13",
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 5,
@@ -111262,7 +111387,8 @@
             "1186021095",
             "1363344766",
             "1334382359",
-            "1450841992"
+            "1450841992",
+            "1452777014"
         ],
         "processed_activities": [
             "removeprojectstudio-86657787",
@@ -111294,10 +111420,11 @@
             "addprojecttostudio-362987429",
             "addprojecttostudio-362987427",
             "removeprojectstudio-86657768",
-            "addprojecttostudio-363144892"
+            "addprojecttostudio-363144892",
+            "addprojecttostudio-364071262"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-13"
+        "last_project_date": "2026-12-18"
     },
     "JacobJJJAAARRR": {
         "active_dates": [
@@ -111638,14 +111765,15 @@
     },
     "Vuicungmoinguoi1905": {
         "active_dates": [
-            "2026-12-12"
+            "2026-12-18"
         ],
         "last_comment_date": "2026-12-12",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [
-            "339290812"
+            "339290812",
+            "339770318"
         ],
         "processed_projects": [],
         "processed_activities": [],
@@ -111690,7 +111818,8 @@
     "meocatcute": {
         "active_dates": [
             "2026-12-16",
-            "2026-12-17"
+            "2026-12-17",
+            "2026-12-18"
         ],
         "last_comment_date": "2026-12-12",
         "total_deducted": 5,
@@ -111702,7 +111831,8 @@
             "339615789",
             "339688884",
             "339689034",
-            "339695522"
+            "339695522",
+            "339762805"
         ],
         "processed_projects": [
             "1445171767",
@@ -111850,7 +111980,7 @@
     },
     "Veeronica_Love": {
         "active_dates": [
-            "2026-12-16"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -111863,17 +111993,20 @@
             "1442717775",
             "1449988856",
             "1445155998",
-            "1451603308"
+            "1451603308",
+            "1440374254",
+            "1452389271"
         ],
         "processed_activities": [
             "becomecurator-161177288",
             "addprojecttostudio-363154778",
             "addprojecttostudio-363154523",
             "addprojecttostudio-363154429",
-            "addprojecttostudio-363154314"
+            "addprojecttostudio-363154314",
+            "addprojecttostudio-364059634"
         ],
         "projects_today": 2,
-        "last_project_date": "2026-12-16"
+        "last_project_date": "2026-12-18"
     },
     "Alex5318": {
         "active_dates": [
@@ -112339,7 +112472,7 @@
     },
     "TUANDAT2013": {
         "active_dates": [
-            "2026-12-13"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -112347,11 +112480,13 @@
         "new_logs": [],
         "processed_comments": [],
         "processed_projects": [
-            "1444384136"
+            "1444384136",
+            "1452723705",
+            "1452704117"
         ],
         "processed_activities": [],
-        "projects_today": 1,
-        "last_project_date": "2026-12-13"
+        "projects_today": 2,
+        "last_project_date": "2026-12-18"
     },
     "Vinh2017abc123": {
         "active_dates": [
@@ -112974,7 +113109,7 @@
     },
     "-Xanthine-": {
         "active_dates": [
-            "2026-12-17"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -112996,7 +113131,9 @@
             "addprojecttostudio-363736031",
             "addprojecttostudio-363735974",
             "addprojecttostudio-363734613",
-            "addprojecttostudio-363887541"
+            "addprojecttostudio-363887541",
+            "addprojecttostudio-364069191",
+            "removeprojectstudio-86827600"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-17"
@@ -113411,7 +113548,7 @@
     },
     "chubaduy67": {
         "active_dates": [
-            "2026-12-15"
+            "2026-12-18"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -113423,7 +113560,8 @@
             "1288048674",
             "1287852702",
             "1447446113",
-            "1450838515"
+            "1450838515",
+            "1452356233"
         ],
         "processed_activities": [
             "addprojecttostudio-363526079",
@@ -113436,8 +113574,8 @@
             "addprojecttostudio-363526064",
             "becomecurator-161238123"
         ],
-        "projects_today": 5,
-        "last_project_date": "2026-12-15"
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
     },
     "phuonglinhnamly": {
         "active_dates": [
@@ -114301,5 +114439,162 @@
         "processed_activities": [],
         "projects_today": 1,
         "last_project_date": "2026-12-18"
+    },
+    "huy3-deptrai": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161308559"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "nnk1166": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1367357038"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-364064468",
+            "becomecurator-161307791"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
+    },
+    "taostudiocuatoi": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "2026-12-18",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [
+            "339771765"
+        ],
+        "processed_projects": [
+            "1452693590"
+        ],
+        "processed_activities": [
+            "removeprojectstudio-86826681",
+            "addprojecttostudio-364062221",
+            "removeprojectstudio-86826299",
+            "addprojecttostudio-364060450",
+            "becomecurator-161306608"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
+    },
+    "matsu2514": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1452733886"
+        ],
+        "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
+    },
+    "vit-nam": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1382598128",
+            "1383726275",
+            "1430334197"
+        ],
+        "processed_activities": [],
+        "projects_today": 3,
+        "last_project_date": "2026-12-18"
+    },
+    "Long_coder": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1392913753"
+        ],
+        "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
+    },
+    "Rumha_": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1351001542"
+        ],
+        "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-18"
+    },
+    "Happy0355": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "2026-12-18",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [
+            "339773684"
+        ],
+        "processed_projects": [],
+        "processed_activities": [],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "phuocvule": {
+        "active_dates": [
+            "2026-12-18"
+        ],
+        "last_comment_date": "2026-12-18",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [
+            "339764143"
+        ],
+        "processed_projects": [],
+        "processed_activities": [],
+        "projects_today": 0,
+        "last_project_date": ""
     }
 }
