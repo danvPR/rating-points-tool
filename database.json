@@ -38054,7 +38054,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-18"
+            "2026-12-19"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -38106,7 +38106,8 @@
             "1449325263",
             "1450502796",
             "1450482576",
-            "1452170468"
+            "1452170468",
+            "1452622037"
         ],
         "processed_activities": [
             "addprojecttostudio-341497689",
@@ -38151,10 +38152,11 @@
             "addprojecttostudio-362417352",
             "addprojecttostudio-362883861",
             "addprojecttostudio-362872779",
-            "addprojecttostudio-363997913"
+            "addprojecttostudio-363997913",
+            "addprojecttostudio-364118663"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-18"
+        "last_project_date": "2026-12-19"
     },
     "Nyberstore": {
         "score": 100,
@@ -48228,7 +48230,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-11-06"
+            "2026-12-19"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -48260,7 +48262,8 @@
             "1387694255",
             "1392557396",
             "1392799744",
-            "1428140815"
+            "1428140815",
+            "1443799884"
         ],
         "processed_activities": [
             "addprojecttostudio-335336360",
@@ -48288,10 +48291,11 @@
             "addprojecttostudio-351037681",
             "addprojecttostudio-351410953",
             "addprojecttostudio-353623345",
-            "addprojecttostudio-353848861"
+            "addprojecttostudio-353848861",
+            "addprojecttostudio-364148612"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-11-06"
+        "last_project_date": "2026-12-19"
     },
     "hakerlormn": {
         "score": 100,
@@ -64176,7 +64180,7 @@
     },
     "22222222ss68": {
         "active_dates": [
-            "2026-12-17"
+            "2026-12-19"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -64189,14 +64193,16 @@
             "1393260820",
             "1448336038",
             "1438734286",
-            "1452451108"
+            "1452451108",
+            "1452788553"
         ],
         "processed_activities": [
             "addprojecttostudio-363663724",
-            "addprojecttostudio-363907093"
+            "addprojecttostudio-363907093",
+            "addprojecttostudio-364139091"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-17"
+        "last_project_date": "2026-12-19"
     },
     "lovuongchiton1234a": {
         "active_dates": [
@@ -95079,6 +95085,12 @@
                     "author": "cunken",
                     "content": "sao m&agrave; ko &dstrok;c &dstrok;c chứ bro ^^ Bạn h&atilde;y tu&acirc;n thủ theo quy &dstrok;ịnh của Studio! https://scratch.mit.edu/projects/1380976637",
                     "datetime_created": "2026-12-18T13:39:55.000Z"
+                },
+                "339806995": {
+                    "id": "339806995",
+                    "author": "phuocvule",
+                    "content": "ok lu&ocirc;n!",
+                    "datetime_created": "2026-12-18T23:26:21.000Z"
                 }
             }
         },
@@ -114611,19 +114623,27 @@
     },
     "phuocvule": {
         "active_dates": [
-            "2026-12-18"
+            "2026-12-19"
         ],
         "last_comment_date": "2026-12-18",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [
-            "339764143"
+            "339764143",
+            "339806995"
         ],
-        "processed_projects": [],
-        "processed_activities": [],
-        "projects_today": 0,
-        "last_project_date": ""
+        "processed_projects": [
+            "1450825942",
+            "1438882689"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-364135762",
+            "addprojecttostudio-364135718",
+            "becomecurator-161313641"
+        ],
+        "projects_today": 2,
+        "last_project_date": "2026-12-19"
     },
     "PEPORTE": {
         "active_dates": [
@@ -114640,5 +114660,23 @@
         ],
         "projects_today": 0,
         "last_project_date": ""
+    },
+    "hung380-890": {
+        "active_dates": [
+            "2026-12-19"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1452711985"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-364151690"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-19"
     }
 }
