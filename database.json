@@ -10817,7 +10817,8 @@
             "340047565",
             "340047577",
             "340070143",
-            "340085668"
+            "340085668",
+            "340117672"
         ],
         "processed_projects": [
             "1331722411",
@@ -52837,7 +52838,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-22"
+            "2026-12-23"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -52852,7 +52853,8 @@
             "1244674084",
             "1378859266",
             "1453426222",
-            "1453574796"
+            "1453574796",
+            "1453784978"
         ],
         "processed_activities": [
             "addprojecttostudio-335665342",
@@ -52862,10 +52864,11 @@
             "addprojecttostudio-341598519",
             "addprojecttostudio-348555343",
             "addprojecttostudio-363816201",
-            "addprojecttostudio-364582329"
+            "addprojecttostudio-364582329",
+            "addprojecttostudio-364834298"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-22"
+        "last_project_date": "2026-12-23"
     },
     "DragonclawTails4K": {
         "score": 100,
@@ -68246,7 +68249,7 @@
     },
     "MIncraftdude2167": {
         "active_dates": [
-            "2026-12-18"
+            "2026-12-23"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -68259,7 +68262,8 @@
             "1447680243",
             "1449753337",
             "1450956589",
-            "1451782006"
+            "1451782006",
+            "1453786087"
         ],
         "processed_activities": [
             "becomecurator-158551015",
@@ -68268,10 +68272,11 @@
             "addprojecttostudio-361519421",
             "addprojecttostudio-362575838",
             "addprojecttostudio-363242915",
-            "addprojecttostudio-363983662"
+            "addprojecttostudio-363983662",
+            "addprojecttostudio-364837811"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-18"
+        "last_project_date": "2026-12-23"
     },
     "Smithy-Chronicles": {
         "active_dates": [
@@ -96344,6 +96349,12 @@
                     "author": "Thai_hung",
                     "content": "HELLO, do you know me =( ",
                     "datetime_created": "2026-12-22T15:36:00.000Z"
+                },
+                "340117672": {
+                    "id": "340117672",
+                    "author": "FleirosAnimator",
+                    "content": "T&ocirc;i biết @manh_noob nhưng... Who is @ahyhy?",
+                    "datetime_created": "2026-12-22T22:59:17.000Z"
                 }
             }
         },
@@ -107283,7 +107294,8 @@
     },
     "Hello_VN123": {
         "active_dates": [
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-23"
         ],
         "last_comment_date": "2026-10-16",
         "total_deducted": 5,
@@ -107387,10 +107399,10 @@
             "1452989756",
             "1452929014",
             "1453012829",
-            "1453199002"
+            "1453199002",
+            "1453685781"
         ],
         "processed_activities": [
-            "addprojecttostudio-352774526",
             "addprojecttostudio-352774455",
             "addprojecttostudio-352875837",
             "removeprojectstudio-85037464",
@@ -107489,10 +107501,11 @@
             "addprojecttostudio-364230906",
             "addprojecttostudio-364225531",
             "addprojecttostudio-364246239",
-            "addprojecttostudio-364412078"
+            "addprojecttostudio-364412078",
+            "addprojecttostudio-364838233"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-20"
+        "last_project_date": "2026-12-23"
     },
     "spookykitty1": {
         "active_dates": [
@@ -116571,5 +116584,23 @@
         "processed_activities": [],
         "projects_today": 1,
         "last_project_date": "2026-12-22"
+    },
+    "crazysctacher1726354": {
+        "active_dates": [
+            "2026-12-23"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1453536357"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-364816028"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-23"
     }
 }
