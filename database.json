@@ -8051,7 +8051,7 @@
         "active_dates": [
             "2026-12-23"
         ],
-        "last_comment_date": "2026-11-27",
+        "last_comment_date": "2026-12-01",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -39861,7 +39861,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-21"
+            "2026-12-24"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -39875,7 +39875,8 @@
             "addprojecttostudio-364518169",
             "addprojecttostudio-364518100",
             "addprojecttostudio-364517731",
-            "addprojecttostudio-364610167"
+            "addprojecttostudio-364610167",
+            "addprojecttostudio-365023194"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-21"
@@ -66346,7 +66347,7 @@
         "active_dates": [
             "2026-12-01"
         ],
-        "last_comment_date": "2026-11-27",
+        "last_comment_date": "2026-12-01",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
@@ -96791,6 +96792,13 @@
             "content": "gi&aacute;ng sinh zui zẻ",
             "datetime_created": "2026-12-23T17:55:58.000Z",
             "replies": {}
+        },
+        "340200776": {
+            "id": "340200776",
+            "author": "hieu_bell",
+            "content": "hello hom nay toi ra mat san pham lam game moi nha : https://scratch.mit.edu/projects/1453989872/",
+            "datetime_created": "2026-12-24T03:03:15.000Z",
+            "replies": {}
         }
     },
     "Thai_hung": {
@@ -115279,7 +115287,7 @@
     },
     "cutecat123275": {
         "active_dates": [
-            "2026-12-23"
+            "2026-12-24"
         ],
         "last_comment_date": "2026-12-15",
         "total_deducted": 0,
@@ -115293,7 +115301,9 @@
         ],
         "processed_activities": [
             "becomecurator-161228649",
-            "addprojecttostudio-364897809"
+            "addprojecttostudio-364897809",
+            "addprojecttostudio-365023493",
+            "removeprojectstudio-86974319"
         ],
         "projects_today": 1,
         "last_project_date": "2026-12-23"
@@ -116925,7 +116935,7 @@
     },
     "CleanFxStudios": {
         "active_dates": [
-            "2026-12-21"
+            "2026-12-24"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -116934,11 +116944,12 @@
         "processed_comments": [],
         "processed_projects": [
             "1453324494",
-            "1453324845"
+            "1453324845",
+            "1453478439"
         ],
         "processed_activities": [],
-        "projects_today": 2,
-        "last_project_date": "2026-12-21"
+        "projects_today": 1,
+        "last_project_date": "2026-12-24"
     },
     "ToBeCountiuned": {
         "active_dates": [
@@ -117298,18 +117309,23 @@
     },
     "hieu_bell": {
         "active_dates": [
-            "2026-12-23"
+            "2026-12-24"
         ],
-        "last_comment_date": "",
+        "last_comment_date": "2026-12-24",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
-        "processed_comments": [],
-        "processed_projects": [],
-        "processed_activities": [
-            "becomecurator-161386298"
+        "processed_comments": [
+            "340200776"
         ],
-        "projects_today": 0,
-        "last_project_date": ""
+        "processed_projects": [
+            "1453989872"
+        ],
+        "processed_activities": [
+            "becomecurator-161386298",
+            "addprojecttostudio-365024912"
+        ],
+        "projects_today": 1,
+        "last_project_date": "2026-12-24"
     }
 }
