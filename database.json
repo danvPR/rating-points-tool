@@ -20880,7 +20880,7 @@
         "score": 100,
         "tier": "XS",
         "active_dates": [
-            "2026-12-20"
+            "2026-12-25"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -20931,7 +20931,8 @@
             "1449443383",
             "1450349592",
             "1452047467",
-            "1453147900"
+            "1453147900",
+            "1454199688"
         ],
         "processed_activities": [
             "addprojecttostudio-341441139",
@@ -20982,10 +20983,11 @@
             "addprojecttostudio-362459332",
             "addprojecttostudio-362852594",
             "addprojecttostudio-363730265",
-            "addprojecttostudio-364366809"
+            "addprojecttostudio-364366809",
+            "addprojecttostudio-365184438"
         ],
         "projects_today": 1,
-        "last_project_date": "2026-12-20"
+        "last_project_date": "2026-12-25"
     },
     "MissyDonut": {
         "score": 100,
@@ -117875,6 +117877,25 @@
             "1454174888"
         ],
         "processed_activities": [],
+        "projects_today": 1,
+        "last_project_date": "2026-12-25"
+    },
+    "sonicdahedgehogfan99": {
+        "active_dates": [
+            "2026-12-25"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [
+            "1367577196"
+        ],
+        "processed_activities": [
+            "addprojecttostudio-365183023",
+            "becomecurator-161400096"
+        ],
         "projects_today": 1,
         "last_project_date": "2026-12-25"
     }
