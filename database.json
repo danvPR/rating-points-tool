@@ -98254,6 +98254,12 @@
                     "author": "khangplus",
                     "content": "Apparently, bots. I also got invited but I haven&rsquo;t joined yet. Anyways hi",
                     "datetime_created": "2026-12-27T08:42:54.000Z"
+                },
+                "340434480": {
+                    "id": "340434480",
+                    "author": "-soulvester",
+                    "content": "hello !",
+                    "datetime_created": "2026-12-27T16:39:41.000Z"
                 }
             }
         },
@@ -98537,6 +98543,20 @@
             "author": "SenpaiWarrior",
             "content": "Hey wassup y&rsquo;all how ya doing\n",
             "datetime_created": "2026-12-27T10:18:27.000Z",
+            "replies": {}
+        },
+        "340441316": {
+            "id": "340441316",
+            "author": "COOLthinghappenHERE",
+            "content": "How did you find me and my old account? translated: L&agrave;m sao bạn t&igrave;m thấy t&ocirc;i v&agrave; t&agrave;i khoản c&utilde; của t&ocirc;i?",
+            "datetime_created": "2026-12-27T20:11:30.000Z",
+            "replies": {}
+        },
+        "340440980": {
+            "id": "340440980",
+            "author": "_M-O-N-I-K-A_",
+            "content": "Hello!! I am english so i sadly dont understand:(",
+            "datetime_created": "2026-12-27T20:03:06.000Z",
             "replies": {}
         }
     },
@@ -120128,7 +120148,8 @@
             "1453913083",
             "1453753178",
             "1453465917",
-            "1454551817"
+            "1454551817",
+            "1454586097"
         ],
         "processed_activities": [
             "addprojecttostudio-365399694",
@@ -120136,9 +120157,10 @@
             "addprojecttostudio-365398051",
             "addprojecttostudio-365539229",
             "addprojecttostudio-365539226",
-            "addprojecttostudio-365539178"
+            "addprojecttostudio-365539178",
+            "addprojecttostudio-365566228"
         ],
-        "projects_today": 1,
+        "projects_today": 2,
         "last_project_date": "2026-12-27"
     },
     "butterflyvibes12": {
@@ -120687,13 +120709,15 @@
     },
     "COOLthinghappenHERE": {
         "active_dates": [
-            "2026-12-26"
+            "2026-12-27"
         ],
-        "last_comment_date": "",
+        "last_comment_date": "2026-12-27",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
-        "processed_comments": [],
+        "processed_comments": [
+            "340441316"
+        ],
         "processed_projects": [],
         "processed_activities": [
             "becomecurator-161417896"
@@ -120844,7 +120868,7 @@
     },
     "loganandmeadow66": {
         "active_dates": [
-            "2026-12-26"
+            "2026-12-27"
         ],
         "last_comment_date": "",
         "total_deducted": 0,
@@ -120853,14 +120877,18 @@
         "processed_comments": [],
         "processed_projects": [
             "1454285936",
-            "1454453942"
+            "1454453942",
+            "1454570572",
+            "1454567513"
         ],
         "processed_activities": [
             "addprojecttostudio-365442391",
-            "addprojecttostudio-365440323"
+            "addprojecttostudio-365440323",
+            "addprojecttostudio-365564834",
+            "addprojecttostudio-365549981"
         ],
         "projects_today": 2,
-        "last_project_date": "2026-12-26"
+        "last_project_date": "2026-12-27"
     },
     "Littleflyingangel987": {
         "active_dates": [
@@ -121095,14 +121123,15 @@
     },
     "-soulvester": {
         "active_dates": [
-            "2026-12-26"
+            "2026-12-27"
         ],
-        "last_comment_date": "2026-12-26",
+        "last_comment_date": "2026-12-27",
         "total_deducted": 0,
         "new_comments": [],
         "new_logs": [],
         "processed_comments": [
-            "340379557"
+            "340379557",
+            "340434480"
         ],
         "processed_projects": [],
         "processed_activities": [],
@@ -121606,6 +121635,72 @@
         ],
         "processed_projects": [],
         "processed_activities": [],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "teenydancer4321": {
+        "active_dates": [
+            "2026-12-27"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161427956"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "_M-O-N-I-K-A_": {
+        "active_dates": [
+            "2026-12-27"
+        ],
+        "last_comment_date": "2026-12-27",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [
+            "340440980"
+        ],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161427834"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "pino2015": {
+        "active_dates": [
+            "2026-12-27"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161427718"
+        ],
+        "projects_today": 0,
+        "last_project_date": ""
+    },
+    "astro_empire202": {
+        "active_dates": [
+            "2026-12-27"
+        ],
+        "last_comment_date": "",
+        "total_deducted": 0,
+        "new_comments": [],
+        "new_logs": [],
+        "processed_comments": [],
+        "processed_projects": [],
+        "processed_activities": [
+            "becomecurator-161427622"
+        ],
         "projects_today": 0,
         "last_project_date": ""
     }
